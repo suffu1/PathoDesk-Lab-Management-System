@@ -5,6 +5,9 @@
 ![MySQL/SQLite](https://img.shields.io/badge/Database-MySQL%20%7C%20SQLite-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![GraalVM](https://img.shields.io/badge/GraalVM-Native%20Image-EC8545?style=for-the-badge&logo=oracle&logoColor=white)
 
+THIS SOFTWARE IS AVIAILABLE ON MICROSOFT STORE : https://apps.microsoft.com/detail/9N5FB8V29PQX?hl=en-us&gl=IN&ocid=pdpshare
+OUR WEBSITE IS : www.pathodesk.in
+
 > **Note:** This repository serves as a portfolio showcase for **PathoDesk**. The source code is strictly closed-source and proprietary, as it is currently deployed and serving a commercial pathology laboratory.
 
 ## 📋 About The Project
